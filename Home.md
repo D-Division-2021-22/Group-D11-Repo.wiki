@@ -19,3 +19,8 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |13.|You need led lighting system on it?|Yes|Function|
 |14.|Whether the gems should be sorted one at a time?|Yes|Constraint|
 |15.|whether it should work on battery or electricity?|Electricity|Function|
+## 1.2 Basic Survey and requirements
+  Table 2: Observation from a literature survey
+|SI.NO|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
+|1|
