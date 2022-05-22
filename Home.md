@@ -1,16 +1,21 @@
 # Need statement 
 A chocolate shop needs a machine which will be able to sort the gems based on color and also display the count of each color of sorted gems.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+## 1.1 Questions and answer
+|SI No.|Questions|Answer|Objective/Function/Constraint|
+|------|---------|------|-----------------------------|
+|1.|We need a machine that will sort the gems based on colour?|Yes, we can create a machine which can sort the gems based on colour|Objective|
+|2.|Do you want the sorted gems to packed in the wrapper ?|No,we want machine only for sorting purpose |Function|
+|3.|Do you need automatic machine or semiautomatic machine ?|We are in need of semiautomatic machine |Objective|
+|4.|Do you need the count of gems sorted to be displayed on digital display ?|Yes,we want the count of gems  sorted to be displayed|Function|
+|5.|Do you need any type of indicator when the sorting machine becomes full?|Yes,we need a indicator that could indicate the sorting machine is full|Function|
+|6.|What should be the size of the machine?|2 to 3 feet|Constraint|
+|7.|What is your budget?|3500|Constraint|
+|8.|At what time do you want this machine?|Within 1 month |Constraint|
+|9.|What should be the weight of the machine?|3kg|Constraint|
+|10.|Whether you need portable or fixed machine?|Machine should be portable|Objective|
+|11.|Is the machine is user friendly?|Yes|Objective|
+|12.|Which type of indicator you want?|Buzzer|Function|
+|13.|You need led lighting system on it?|Yes|Function|
+|14.|Whether the gems should be sorted one at a time?|Yes|Constraint|
+|15.|whether it should work on battery or electricity?|Electricity|Function|
