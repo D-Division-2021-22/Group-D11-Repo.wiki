@@ -34,3 +34,4 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |1|Machine should be Semi-automatic|
 |2|Machine should be portable|
 |3|Machine should be User-friendly|
+# Problem definition version 1.1 :-
