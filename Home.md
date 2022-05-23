@@ -23,4 +23,6 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
   Table 2: Observation from a literature survey
 |SI.NO|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
-|1|
+|1|Weight of Machine|It should be easy to carry and transportable|
+|2|Cost|Machine should be built with minimum budget|
+|3|Materials to be used|Materials used to build, must be of light weight|
