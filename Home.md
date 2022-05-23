@@ -5,7 +5,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |SI No.|Questions|Answer|Objective/Function/Constraint|
 |------|---------|------|-----------------------------|
 |1.|We need a machine that will sort the gems based on colour?|Yes, we can create a machine which can sort the gems based on colour|Objective|
-|2.|Do you want the sorted gems to packed in the wrapper ?|No,we want machine only for sorting purpose |Function|
+|2.|Do you want the sorted gems to packed i## ## n the wrapper ?|No,we want machine only for sorting purpose |Function|
 |3.|Do you need automatic machine or semiautomatic machine ?|We are in need of semiautomatic machine |Objective|
 |4.|Do you need the count of gems sorted to be displayed on digital display ?|Yes,we want the count of gems  sorted to be displayed|Function|
 |5.|Do you need any type of indicator when the sorting machine becomes full?|Yes,we need a indicator that could indicate the sorting machine is full|Function|
@@ -35,3 +35,9 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |2|Machine should be portable|
 |3|Machine should be User-friendly|
 # Problem definition version 1.1 :-
+Design a semi automatic gem sorting machine, which is able to do accurate sorting process, it should be portable and user friendly
+# 1.4 Identify constraints
+## Step 1: Prepare a list of design constraints
+      Table 4: Identified Constraints
+|SI.NO|Constraint|
+|-----|----------|
