@@ -26,3 +26,9 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |1|Weight of Machine|It should be easy to carry and transportable|
 |2|Cost|Machine should be built with minimum budget|
 |3|Materials to be used|Materials used to build, must be of light weight|
+## 1.3 Identifying Client's Objectives
+### Step 1: Prepare a list of design objectives
+  Table 3: Objectives identified
+|SI.NO|Objectives|
+|-----|----------|
+|1|
