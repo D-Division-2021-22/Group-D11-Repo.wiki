@@ -44,9 +44,13 @@ Design a semi automatic gem sorting machine, which is able to do accurate sortin
 |1|Machine should be less weighted|
 |2|Dimensions 5 cubic ft|
 |3|Cost of the machine should be within Rs-4000|
+Design a semi automatic gem sorting machine, which is able to do accurate sorting process, it should be portable and user friendly. Machine must not exceed the weight of 4 kg, it should sort one gem at a time, budget to build should not exceed 3500.
 ## 1.5 Establish Functions
 ### Step 1: Prepare a list of design functions
 Table 5: Identified Functions
 |SI.NO|Functions|
 |-----|---------|
-|1|
+|1|it should indicate when storage is full|
+|2|it should indicate the presence of electricity |
+|3|it should sense the gems based on color|
+|4|it should sense
