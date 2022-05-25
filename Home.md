@@ -22,7 +22,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |15.|whether it should work on battery or electricity?|Electricity|Function|
 ## 1.2 Basic Survey and requirements
       Table 2: Observation from a literature survey
-|SI.NO|Observation from Surveys|Requirements|
+|SI.NO.|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
 |1|Weight of Machine|It should be easy to carry and transportable|
 |2|Cost|Machine should be built with minimum budget|
@@ -30,7 +30,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 ## 1.3 Identifying Client's Objectives
 ### Step 1: Prepare a list of design objectives
       Table 3: Objectives identified
-|SI.NO|Objectives|
+|SI.NO.|Objectives|
 |-----|----------|
 |1|Machine should be Semi-automatic|
 |2|Machine should be portable|
@@ -40,7 +40,7 @@ Design a semi automatic gem sorting machine, which is able to do accurate sortin
 # 1.4 Identify constraints
 ## Step 1: Prepare a list of design constraints
       Table 4: Identified Constraints
-|SI.NO|Constraint|
+|SI.NO.|Constraint|
 |-----|----------|
 |1|Machine should be less weighted|
 |2|Dimensions 5 cubic ft|
@@ -50,7 +50,7 @@ Design a semi automatic gem sorting machine, which is able to do accurate sortin
 ## 1.5 Establish Functions
 ### Step 1: Prepare a list of design functions
 Table 5: Identified Functions
-|SI.NO|Functions|
+|SI.NO.|Functions|
 |-----|---------|
 |1|it should indicate when storage is full|
 |2|it should indicate the presence of electricity |
@@ -58,3 +58,31 @@ Table 5: Identified Functions
 |4|it should sense the defected gems |
 |5|it should take the gems from the storage to the the sensing area|
 |6|it should transfer the sorted gems to the respective container|
+
+## Activity-1
+|SI.NO.|Functions from User Perspective|Functions from Designer Perspective|
+|------|-------------------------------|-----------------------------------|
+|1.|||
+|2.|||
+|3.|||
+|4.|||
+|5.|||
+|6.|||
+|7.|||
+|8.|||
+## Activity-2-Function Tree(Paste Image Below)
+
+## Activity-3-Morphological Chart 
+|SI.NO.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|------|------------|-------|-------|-------|-------|
+|1.||||||
+|2.||||||
+|3.||||||
+|4.||||||
+## Activity-4-Selection of means fo each concepts
+|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
+|------------|---------|---------|---------|---------|
+||||||
+||||||
+||||||
+
