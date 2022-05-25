@@ -2,6 +2,7 @@
 A chocolate shop needs a machine which will be able to sort the gems based on color and also display the count of each color of sorted gems.
 
 ## 1.1 Questions and answer
+      Table 1: Questions and answers
 |SI No.|Questions|Answer|Objective/Function/Constraint|
 |------|---------|------|-----------------------------|
 |1.|We need a machine that will sort the gems based on colour?|Yes, we can create a machine which can sort the gems based on colour|Objective|
@@ -20,7 +21,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |14.|Whether the gems should be sorted one at a time?|Yes|Constraint|
 |15.|whether it should work on battery or electricity?|Electricity|Function|
 ## 1.2 Basic Survey and requirements
-  Table 2: Observation from a literature survey
+      Table 2: Observation from a literature survey
 |SI.NO|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
 |1|Weight of Machine|It should be easy to carry and transportable|
@@ -28,14 +29,14 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |3|Materials to be used|Materials used to build, must be of light weight|
 ## 1.3 Identifying Client's Objectives
 ### Step 1: Prepare a list of design objectives
-  Table 3: Objectives identified
+      Table 3: Objectives identified
 |SI.NO|Objectives|
 |-----|----------|
 |1|Machine should be Semi-automatic|
 |2|Machine should be portable|
 |3|Machine should be User-friendly|
 # Problem definition version 1.1 :-
-Design a semi automatic gem sorting machine, which is able to do accurate sorting process, it should be portable and user friendly
+Design a semi automatic gem sorting machine, which is able to do accurate sorting process, it should be portable and user friendly.
 # 1.4 Identify constraints
 ## Step 1: Prepare a list of design constraints
       Table 4: Identified Constraints
@@ -44,6 +45,7 @@ Design a semi automatic gem sorting machine, which is able to do accurate sortin
 |1|Machine should be less weighted|
 |2|Dimensions 5 cubic ft|
 |3|Cost of the machine should be within Rs-4000|
+# Problem definition version 1.2 :-
 Design a semi automatic gem sorting machine, which is able to do accurate sorting process, it should be portable and user friendly. Machine must not exceed the weight of 4 kg, it should sort one gem at a time, budget to build should not exceed 3500.
 ## 1.5 Establish Functions
 ### Step 1: Prepare a list of design functions
