@@ -41,3 +41,6 @@ Design a semi automatic gem sorting machine, which is able to do accurate sortin
       Table 4: Identified Constraints
 |SI.NO|Constraint|
 |-----|----------|
+|1|Machine should be less weighted|
+|2|Dimensions 5 cubic ft|
+|3|Cost of the machine should be within Rs-4000|
