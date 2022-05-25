@@ -62,23 +62,26 @@ Table 5: Identified Functions
 ## Activity-1
 |SI.NO.|Functions from User Perspective|Functions from Designer Perspective|
 |------|-------------------------------|-----------------------------------|
-|1.|||
-|2.|||
-|3.|||
-|4.|||
-|5.|||
-|6.|||
-|7.|||
-|8.|||
+|1.|Sorting of gems|Storage|
+|2.|Sense the gems based on the colour|Take the gems from the storage to sensing area|
+|3.|Number of gems should be displayed|It should sense the gems based on colour|
+|4.||It should sense the gems one at a time|
+|5.||It should pass to the respective container based on colour|
+|6.||It should buzzer the alarm when the container is full|
+|7.||It should indicate the presence of electricity|
+|8.||number of sorted gems should be displayed|
+|9.||sense the broken gems|
+|10.||broken gems pass to the other container|
+|11.||gems placing device|
 ## Activity-2-Function Tree(Paste Image Below)
 
 ## Activity-3-Morphological Chart 
 |SI.NO.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |------|------------|-------|-------|-------|-------|
-|1.||||||
-|2.||||||
-|3.||||||
-|4.||||||
+|1.|Storage|container|box|cup||
+|2.|Indication|led|buzzer|display||
+|3.|Gems placing device|force from gems accumulation||||
+|4.|Sorting the gems|sensor||||
 ## Activity-4-Selection of means fo each concepts
 |Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
 |------------|---------|---------|---------|---------|
