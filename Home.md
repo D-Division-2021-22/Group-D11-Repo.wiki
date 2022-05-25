@@ -53,4 +53,6 @@ Table 5: Identified Functions
 |1|it should indicate when storage is full|
 |2|it should indicate the presence of electricity |
 |3|it should sense the gems based on color|
-|4|it should sense
+|4|it should sense the defected gems |
+|5|it should take the gems from the storage to the the sensing area|
+|6|it should transfer the sorted gems to the respective container|
