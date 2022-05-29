@@ -87,6 +87,21 @@ Table 5: Identified Functions
 |4.|Sensing|sensor||||
 # Activity-4-Selection of Means of concept
 |SI.NO|Subfunctions|Means1|Means2|Means3|Means4|
-|-----|-------------|------|------|------|------|
+|-----|-------------|------|-----|------|------|
+|1|Storage|![download (5)](https://user-images.githubusercontent.com/105409923/170871897-d054e041-da91-46d0-bd31-6939887249ef.jpg)|![download (4)](https://user-images.githubusercontent.com/105409923/170871935-ea7f481d-2b72-487f-9a10-6968c333d152.jpg)|![image](https://user-images.githubusercontent.com/105409923/170872472-4a18eea6-300f-4bf8-8928-85fac301c248.png)|
+|2|indication|![images (9)](https://user-images.githubusercontent.com/105409923/170872024-2e425318-58ad-4ec0-a6ae-a62791af3190.jpg)|![download (2)](https://user-images.githubusercontent.com/105409923/170872047-b52ec6fe-8eea-432f-8cfd-2656c203f223.jpg)|![download (3)](https://user-images.githubusercontent.com/105409923/170872072-59189595-4f77-413b-b5f9-c7ac7d3f448f.jpg)|
+|3|gems placing device|![download (6)](https://user-images.githubusercontent.com/105409923/170872158-2a39306b-cf35-4968-8b28-18f1e200ccd0.jpg)|![Modular-Belt-Conveyors](https://user-images.githubusercontent.com/105409923/170872180-38c76d6b-0c67-4720-ae59-d69f262bf202.jpg)|![Cleated-Belt-Conveyors](https://user-images.githubusercontent.com/105409923/170872214-37950f9c-973b-4515-b7c6-6f7cae5645cf.jpg)|
+|4|Sensing|![download (7)](https://user-images.githubusercontent.com/105409923/170872339-30d28354-326e-42bc-adf8-787299705149.jpg)|![download (8)](https://user-images.githubusercontent.com/105409923/170872369-8472b17f-dec5-40a8-9791-6d75d12ebd64.jpg)|![download (9)](https://user-images.githubusercontent.com/105409923/170872391-8f768530-6197-4189-8f32-6ae4fc50a86e.jpg)|
+
+
+
+
+
+
+
+
+
+
+
 
 
