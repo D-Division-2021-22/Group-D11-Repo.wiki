@@ -79,13 +79,6 @@ Table 5: Identified Functions
 ## Activity-2-Function Tree(Paste Image Below)
 
 ## Activity-3-Morphological Chart 
-|SI.NO.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
-|------|------------|-------|-------|-------|-------|
-|1.|Storage|container|box|cup||
-|2.|Indication|led|buzzer|display||
-|3.|Gems placing device|force from gems accumulation|conveyor belt|moving path||
-|4.|Sensing|sensor||||
-# Activity-4-Selection of Means of concept
 |SI.NO|Subfunctions|Means1|Means2|Means3|Means4|
 |-----|-------------|------|-----|------|------|
 |1|Storage|![download (5)](https://user-images.githubusercontent.com/105409923/170871897-d054e041-da91-46d0-bd31-6939887249ef.jpg)|![download (4)](https://user-images.githubusercontent.com/105409923/170871935-ea7f481d-2b72-487f-9a10-6968c333d152.jpg)|![image](https://user-images.githubusercontent.com/105409923/170872472-4a18eea6-300f-4bf8-8928-85fac301c248.png)|
