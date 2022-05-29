@@ -85,6 +85,7 @@ Table 5: Identified Functions
 |2.|Indication|led|buzzer|display||
 |3.|Gems placing device|force from gems accumulation|conveyor belt|moving path||
 |4.|Sensing|sensor||||
-# Activity-4
+# Activity-4-Selection of Means of concept
+
 
 
