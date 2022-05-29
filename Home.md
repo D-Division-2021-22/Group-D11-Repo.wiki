@@ -86,6 +86,7 @@ Table 5: Identified Functions
 |3.|Gems placing device|force from gems accumulation|conveyor belt|moving path||
 |4.|Sensing|sensor||||
 # Activity-4-Selection of Means of concept
-
+|SI.NO|Subfunctions|Means1|Means2|Means3|Means4|
+|-----|-------------|------|------|------|------|
 
 
