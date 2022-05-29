@@ -64,15 +64,18 @@ Table 5: Identified Functions
 |------|-------------------------------|-----------------------------------|
 |1.|Sorting of gems|Storage|
 |2.|Sense the gems based on the colour|Take the gems from the storage to sensing area|
-|3.|Number of gems should be displayed|It should sense the gems based on colour|
+|3.|Count of gems should be displayed|It should sense the gems based on colour|
 |4.||It should sense the gems one at a time|
-|5.||It should pass to the respective container based on colour|
-|6.||It should buzzer the alarm when the container is full|
+|5.||It should be transferred to the respective color container|
+|6.||It should buzzer the alarm when the container is empty|
 |7.||It should indicate the presence of electricity|
-|8.||number of sorted gems should be displayed|
+|8.||count of sorted gems should be displayed|
 |9.||sense the broken gems|
-|10.||broken gems pass to the other container|
-|11.||gems placing device|
+|10.||broken gems should be transferred to the dustbin|
+|11.||count the gems sorted|
+|12||it should sense the sensing area storage when it becomes full|
+|13||it should stop the transfer of gems from the storage to sensing area when the sensing area storage becomes full|
+|14||it should buzzer alarm when the sensing area storage becomes full|
 ## Activity-2-Function Tree(Paste Image Below)
 
 ## Activity-3-Morphological Chart 
@@ -80,12 +83,7 @@ Table 5: Identified Functions
 |------|------------|-------|-------|-------|-------|
 |1.|Storage|container|box|cup||
 |2.|Indication|led|buzzer|display||
-|3.|Gems placing device|force from gems accumulation||||
-|4.|Sorting the gems|sensor||||
-## Activity-4-Selection of means fo each concepts
-|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
-|------------|---------|---------|---------|---------|
-||||||
-||||||
-||||||
+|3.|Gems placing device|force from gems accumulation|conveyor belt|moving path||
+|4.|Sensing|sensor||||
+
 
