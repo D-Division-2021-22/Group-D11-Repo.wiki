@@ -77,6 +77,8 @@ Table 5: Identified Functions
 |13||it should stop the transfer of gems from the storage to sensing area when the sensing area storage becomes full|
 |14||it should buzzer alarm when the sensing area storage becomes full|
 ## Activity-2-Function Tree(Paste Image Below)
+![expo](https://user-images.githubusercontent.com/105409930/171629037-a57ca9dc-c971-4626-918b-04b538cc7726.jpeg)
+
 
 ## Activity-3-Morphological Chart 
 |SI.NO|Subfunctions|Means1|Means2|Means3|Means4|
