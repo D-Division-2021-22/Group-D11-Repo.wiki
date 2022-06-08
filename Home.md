@@ -111,7 +111,7 @@ Table 5: Identified Functions
 ### Design 2
 ### Design 3
 
-## Activity 2.1 :Functional Clustering
+## Activity 2.1 :Functional Clustering(Paste Image Below)
 ## Activity 2.2 :Subsystem List
 |SI.No.|Subsystem|
 |------|---------|
