@@ -88,15 +88,55 @@ Table 5: Identified Functions
 |3|gems placing device|![download (6)](https://user-images.githubusercontent.com/105409923/170872158-2a39306b-cf35-4968-8b28-18f1e200ccd0.jpg)|![Modular-Belt-Conveyors](https://user-images.githubusercontent.com/105409923/170872180-38c76d6b-0c67-4720-ae59-d69f262bf202.jpg)|![Cleated-Belt-Conveyors](https://user-images.githubusercontent.com/105409923/170872214-37950f9c-973b-4515-b7c6-6f7cae5645cf.jpg)|
 |4|Sensing|![download (7)](https://user-images.githubusercontent.com/105409923/170872339-30d28354-326e-42bc-adf8-787299705149.jpg)|![download (8)](https://user-images.githubusercontent.com/105409923/170872369-8472b17f-dec5-40a8-9791-6d75d12ebd64.jpg)|![download (9)](https://user-images.githubusercontent.com/105409923/170872391-8f768530-6197-4189-8f32-6ae4fc50a86e.jpg)|
 
+## Task 1-Assign weights to the objectives
+|Objectives|Weights|
+|----------|-------|
+|Safety||
+|Ease of use||
+|Portability||
+|Use of standard parts||
+|Cost||
+## Task 2-Write Pugh chart for the 4 alternative designs shown in figures
+|Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|----------|-------|--------|--------|--------|--------|
+|Safety||||||
+|Ease of use||||||
+|Portability||||||
+|Use of standard parts||||||
+|Use of standard parts||||||
+### Design Idea 1
+### Design Idea 2
+### Design Idea 3
 
+## Activity 2.1 :Functional Clustering
+## Activity 2.2 :Subsystem List
+|SI.No.|Subsystem|
+|------|---------|
+|1||
+|2||
+|3||
+|4||
+## Activity 3 :Interaction Details
+|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
+|-----------|-----------|-----------|-----------|
+|Energy||||
+|Data||||
+|Material||||
 
+|Subsystem 2|Subsystem 1|Subsystem 2|Subsystem 3|
+|-----------|-----------|-----------|-----------|
+|Energy||||
+|Data||||
+|Material||||
 
+|Subsystem 3|Subsystem 1|Subsystem 3|Subsystem 4|
+|-----------|-----------|-----------|-----------|
+|Energy||||
+|Data||||
+|Material||||
 
-
-
-
-
-
-
-
-
+|Subsystem 4|Subsystem 1|Subsystem 2|Subsystem 3|
+|-----------|-----------|-----------|-----------|
+|Energy||||
+|Data||||
+|Material||||
