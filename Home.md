@@ -77,7 +77,7 @@ Table 5: Identified Functions
 |13||it should stop the transfer of gems from the storage to sensing area when the sensing area storage becomes full|
 |14||it should buzzer alarm when the sensing area storage becomes full|
 ## Activity-2-Function Tree(Paste Image Below)
-![expo](https://user-images.githubusercontent.com/105409930/171629037-a57ca9dc-c971-4626-918b-04b538cc7726.jpeg)
+![image](https://user-images.githubusercontent.com/105409930/172689921-129f0c91-3ac3-49d6-8bcf-2d50e2b875fc.png)
 
 
 ## Activity-3-Morphological Chart 
@@ -91,31 +91,34 @@ Table 5: Identified Functions
 ## Task 1-Assign weights to the objectives
 |Objectives|Weights|
 |----------|-------|
-|Safety||
-|Ease of use||
-|Portability||
-|Use of standard parts||
-|Cost||
+|Safety|5|
+|Ease of use|9|
+|Portability|8|
+|Use of standard parts|7|
+|Cost|6|
 ## Task 2-Write Pugh chart for the 4 alternative designs shown in figures
 |Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |----------|-------|--------|--------|--------|--------|
-|Safety||||||
-|Ease of use||||||
-|Portability||||||
-|Use of standard parts||||||
-|Use of standard parts||||||
-### Design Idea 1
-### Design Idea 2
-### Design Idea 3
+|Safety|5|||||
+|Ease of use|9|||||
+|Portability|8|||||
+|Use of standard parts|7|||||
+|Cost|6|||||
+|Score(+)|||||
+|Score(-)|||||
+|Total|
+### Design 1
+### Design 2
+### Design 3
 
 ## Activity 2.1 :Functional Clustering
 ## Activity 2.2 :Subsystem List
 |SI.No.|Subsystem|
 |------|---------|
-|1||
-|2||
-|3||
-|4||
+|1|Storage|
+|2|Indication|
+|3|Sensing|
+|4|Gems placing device|
 ## Activity 3 :Interaction Details
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
