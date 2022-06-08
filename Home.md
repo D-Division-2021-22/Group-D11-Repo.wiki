@@ -97,16 +97,16 @@ Table 5: Identified Functions
 |Use of standard parts|7|
 |Cost|6|
 ## Task 2-Write Pugh chart for the 4 alternative designs shown in figures
-|Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
-|----------|-------|--------|--------|--------|--------|
-|Safety|5|||||
-|Ease of use|9|||||
-|Portability|8|||||
-|Use of standard parts|7|||||
-|Cost|6|||||
-|Score(+)|||||
-|Score(-)|||||
-|Total|
+|Objectives|Weights|Design 1|Design 2|Design 3|
+|----------|-------|--------|--------|--------|
+|Safety|5|-|0|+|
+|Ease of use|9|-|0|++|
+|Portability|8|-|0|-|
+|Use of standard parts|7|++|0|+|
+|Cost|6|-|0|+|
+|Score(+)||14|0|36|
+|Score(-)||-28|0|-8|
+|Total||-14|0|28|
 ### Design 1
 ### Design 2
 ### Design 3
@@ -120,25 +120,25 @@ Table 5: Identified Functions
 |3|Sensing|
 |4|Gems placing device|
 ## Activity 3 :Interaction Details
-|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
+|Storage Unit|Indication Unit|Sensing Unit|Gems Placing Unit|
 |-----------|-----------|-----------|-----------|
 |Energy||||
 |Data||||
 |Material||||
 
-|Subsystem 2|Subsystem 1|Subsystem 2|Subsystem 3|
+|Indication Unit|Storage Unit|Indication Unit|Sensing Unit|
 |-----------|-----------|-----------|-----------|
 |Energy||||
 |Data||||
 |Material||||
 
-|Subsystem 3|Subsystem 1|Subsystem 3|Subsystem 4|
+|Sensing Unit|Storage Unit|Sensing Unit|Gems Placing Unit|
 |-----------|-----------|-----------|-----------|
 |Energy||||
 |Data||||
 |Material||||
 
-|Subsystem 4|Subsystem 1|Subsystem 2|Subsystem 3|
+|Gems Placing Unit|Storage Unit|Indication Unit|Sensing Unit|
 |-----------|-----------|-----------|-----------|
 |Energy||||
 |Data||||
