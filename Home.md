@@ -3,34 +3,34 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 
 ## 1.1 Questions and answer
       Table 1: Questions and answers
-|SI No.|Questions|Answer|Objective/Function/Constraint|
+|SI. No.| Questions| Answer |Objective/Function/Constraint|
 |------|---------|------|-----------------------------|
-|1.|We need a machine that will sort the gems based on colour?|Yes, we can create a machine which can sort the gems based on colour|Objective|
-|2.|Do you want the sorted gems to packed in the wrapper ?|No,we want machine only for sorting purpose |Function|
+|1.|We need a machine that will sort the gems based on colour?| Yes, we can create a machine which can sort the gems based on colour | Objective|
+|2.|Do you want the sorted gems to packed in the wrapper ?|No, we want machine only for sorting purpose |Function|
 |3.|Do you need automatic machine or semiautomatic machine ?|We are in need of semiautomatic machine |Objective|
-|4.|Do you need the count of gems sorted to be displayed on digital display ?|Yes,we want the count of gems  sorted to be displayed|Function|
-|5.|Do you need any type of indicator when the sorting machine becomes full?|Yes,we need a indicator that could indicate the sorting machine is full|Function|
+|4.|Do you need the count of gems sorted to be displayed on digital display ?|Yes, we want the count of gems  sorted to be displayed| Function|
+|5.|Do you need any type of indicator when the sorting machine becomes full?|Yes, we need a indicator that could indicate the sorting machine is full| Function|
 |6.|What should be the size of the machine?|1x1x1|Constraint|
 |7.|What is your budget?|3500|Constraint|
 |8.|At what time do you want this machine?|Within 1 month |Constraint|
 |9.|What should be the weight of the machine?|3kg|Constraint|
-|10.|Whether you need portable or fixed machine?|Machine should be portable|Objective|
-|11.|Is the machine is user friendly?|Yes|Objective|
-|12.|Which type of indicator you want?|Buzzer|Function|
-|13.|You need led lighting system on it?|Yes|Function|
-|14.|Whether the gems should be sorted one at a time?|Yes|Constraint|
-|15.|whether it should work on battery or electricity?|Electricity|Function|
+|10.|Whether you need portable or fixed machine?|Machine should be portable| Objective|
+|11.|Is the machine is user friendly?|Yes| Objective|
+|12.|Which type of indicator you want?|Buzzer| Function|
+|13.|You need led lighting system on it?|Yes| Function|
+|14.|Whether the gems should be sorted one at a time?|Yes| Constraint|
+|15.|whether it should work on battery or electricity?|Electricity| Function|
 ## 1.2 Basic Survey and requirements
       Table 2: Observation from a literature survey
-|SI.NO.|Observation from Surveys|Requirements|
+|SI.NO.| Observation from Surveys| Requirements|
 |-----|------------------------|------------|
-|1|Weight of Machine|It should be easy to carry and transportable|
+|1|Weight of Machine| It should be easy to carry and transportable|
 |2|Cost|Machine should be built with minimum budget|
-|3|Materials to be used|Materials used to build, must be of light weight|
+|3|Materials to be used| Materials used to build, must be of light weight|
 ## 1.3 Identifying Client's Objectives
 ### Step 1: Prepare a list of design objectives
       Table 3: Objectives identified
-|SI.NO.|Objectives|
+|SI.NO.| Objectives|
 |-----|----------|
 |1|Machine should be Semi-automatic|
 |2|Machine should be portable|
@@ -40,7 +40,7 @@ Design a semi automatic gem sorting machine, which is able to do accurate sortin
 # 1.4 Identify constraints
 ## Step 1: Prepare a list of design constraints
       Table 4: Identified Constraints
-|SI.NO.|Constraint|
+|SI.NO.| Constraint|
 |-----|----------|
 |1|Machine should be less weighted|
 |2|Dimensions 1 cubic ft|
@@ -50,7 +50,7 @@ Design a semi automatic gem sorting machine, which is able to do accurate sortin
 ## 1.5 Establish Functions
 ### Step 1: Prepare a list of design functions
 Table 5: Identified Functions
-|SI.NO.|Functions|
+|SI.NO.| Functions|
 |-----|---------|
 |1|It should indicate when storage is full|
 |2|It should indicate the presence of electricity |
@@ -60,11 +60,11 @@ Table 5: Identified Functions
 |6|It should transfer the sorted gems to the respective container|
 
 ## Activity-1
-|SI.NO.|Functions from User Perspective|Functions from Designer Perspective|
+|SI .NO. |Functions from User Perspective |Functions from Designer Perspective|
 |------|-------------------------------|-----------------------------------|
-|1.|Sorting of gems|Storage|
-|2.|Sense the gems based on the colour|Take the gems from the storage to sensing area|
-|3.|Count of gems should be displayed|It should sense the gems based on colour|
+|1.|Sorting of gems| Storage|
+|2.|Sense the gems based on the colour | Take the gems from the storage to sensing area|
+|3.|Count of gems should be displayed| It should sense the gems based on colour |
 |4.||It should sense the gems one at a time|
 |5.||It should be transferred to the respective color container|
 |6.||It should buzzer the alarm when the container is empty|
@@ -89,7 +89,7 @@ Table 5: Identified Functions
 |4|Sensing|![download (7)](https://user-images.githubusercontent.com/105409923/170872339-30d28354-326e-42bc-adf8-787299705149.jpg)|![download (8)](https://user-images.githubusercontent.com/105409923/170872369-8472b17f-dec5-40a8-9791-6d75d12ebd64.jpg)|![download (9)](https://user-images.githubusercontent.com/105409923/170872391-8f768530-6197-4189-8f32-6ae4fc50a86e.jpg)|
 
 ## Task 1-Assign weights to the objectives
-|Objectives|Weights|
+| Objectives |Weights|
 |----------|-------|
 |Safety|5|
 |Ease of use|9|
@@ -97,7 +97,7 @@ Table 5: Identified Functions
 |Use of standard parts|7|
 |Cost|6|
 ## Task 2-Write Pugh chart for the 4 alternative designs shown in figures
-|Objectives|Weights|Design 1|Design 2|Design 3|
+| Objectives | Weights |Design 1|Design 2|Design 3|
 |----------|-------|--------|--------|--------|
 |Safety|5|-|0|+|
 |Ease of use|9|-|0|++|
@@ -123,10 +123,34 @@ Table 5: Identified Functions
 ![WhatsApp Image 2022-06-09 at 8 12 34 AM](https://user-images.githubusercontent.com/105409930/172752997-b9ad3a4e-ef54-44b1-bf4c-b8ddeb40a80c.jpeg)
 
 ## Activity 2.2 :Subsystem List
-|SI.No.|Subsystem|
+| SI. No. |Subsystem|
 |------|---------|
 |1|Storage|
 |2|Indication|
 |3|Sensing|
 |4|Gems placing device|
+## Activity 3 :Interaction Details
+|Storage Unit | Indication Unit | Sensing Unit | Gems Placing Unit|
+|-----------|-----------|-----------|-----------|
+|Energy||||
+|Data||||
+|Material||||
+
+|Indication Unit | Storage Unit | Indication Unit |Sensing Unit|
+|-----------|-----------|-----------|-----------|
+|Energy||||
+|Data||||
+|Material||||
+
+|Sensing Unit| Storage Unit| Sensing Unit| Gems Placing Unit|
+|-----------|-----------|-----------|-----------|
+|Energy||||
+|Data||||
+|Material||||
+
+|Gems Placing Unit |Storage Unit |Indication Unit |Sensing Unit|
+|-----------|-----------|-----------|-----------|
+|Energy||||
+|Data||||
+|Material||||
 
