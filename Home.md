@@ -108,10 +108,16 @@ Table 5: Identified Functions
 |Score(-)||-28|0|-8|
 |Total||-14|0|28|
 ### Design 1
+![WhatsApp Image 2022-06-08 at 8 51 19 PM](https://user-images.githubusercontent.com/105409930/172753402-252c35fa-d578-4c3c-a5aa-b37f410a6ebb.jpeg)
+
 ### Design 2
+![image](https://user-images.githubusercontent.com/105409930/172753243-131d7582-c9e3-4461-9466-e3d9937ae12a.png)
+
 ### Design 3
 
 ## Activity 2.1 :Functional Clustering(Paste Image Below)
+![WhatsApp Image 2022-06-09 at 8 12 34 AM](https://user-images.githubusercontent.com/105409930/172752997-b9ad3a4e-ef54-44b1-bf4c-b8ddeb40a80c.jpeg)
+
 ## Activity 2.2 :Subsystem List
 |SI.No.|Subsystem|
 |------|---------|
