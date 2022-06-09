@@ -129,6 +129,7 @@ Table 5: Identified Functions
 |2|Indication|
 |3|Sensing|
 |4|Gems placing device|
+
 ## Activity 3 :Interaction Details
 |Storage Unit | Indication Unit | Sensing Unit | Gems Placing Unit|
 |-----------|-----------|-----------|-----------|
@@ -136,17 +137,17 @@ Table 5: Identified Functions
 |Data||||
 |Material||||
 
-|Indication Unit | Storage Unit | Indication Unit |Sensing Unit|
-|-----------|-----------|-----------|-----------|
-|Energy||||
-|Data||||
-|Material||||
+|Indication Unit | Storage Unit |Sensing Unit|
+|-----------|-----------|-----------|
+|Energy|||
+|Data|yes|no|
+|Material|no||
 
-|Sensing Unit| Storage Unit| Sensing Unit| Gems Placing Unit|
-|-----------|-----------|-----------|-----------|
-|Energy||||
-|Data||||
-|Material||||
+|Sensing Unit| Storage Unit| Gems Placing Unit|
+|-----------|-----------|-----------|
+|Energy|||
+|Data|yes|yes|
+|Material|no|yes|
 
 |Gems Placing Unit |Storage Unit |Indication Unit |Sensing Unit|
 |-----------|-----------|-----------|-----------|
