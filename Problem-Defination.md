@@ -21,3 +21,14 @@ Table 5: Identified Functions
 |4|It should sense the defected gems |
 |5|It should take the gems from the storage to the the sensing area|
 |6|It should transfer the sorted gems to the respective container|
+## 1.5 Establish Functions
+### Step 1: Prepare a list of design functions
+Table 5: Identified Functions
+|SI.NO.| Functions|
+|-----|---------|
+|1|It should indicate when storage is full|
+|2|It should indicate the presence of electricity |
+|3|It should sense the gems based on color|
+|4|It should sense the defected gems |
+|5|It should take the gems from the storage to the the sensing area|
+|6|It should transfer the sorted gems to the respective container|
