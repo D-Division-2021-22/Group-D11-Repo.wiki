@@ -1,37 +1,8 @@
-# Need statement 
-A chocolate shop needs a machine which will be able to sort the gems based on color and also display the count of each color of sorted gems.
+# Welcome to the group D 11
+## Team Mentor: Abhinay Gupta
+|Sr No.|Name of the Member|Branch|Hobbies|Address|Photo|
+|------|------------------|------|-------|-------|-----|
+|1|Amit Sandeep Raikar|Computer Science|Drawing, Playing Cricket|Devawada, Sadashivgad, Karwar|![WhatsApp Image 2022-05-16 at 3 18 01 PM](https://user-images.githubusercontent.com/105409930/168571723-0176ec87-5ad9-4528-9481-11cf2dc149b5.jpeg)
+|2|Nabeela M Bepari|Electricals and Electronics|Swimming, Dancing, Drawing, Playing Basketball|Asadkhan Colony, Veerbadra Nagar, Belagavi|![Screenshot_20220515_161108](https://user-images.githubusercontent.com/105409930/168571877-bccd38b1-0906-4c98-89fd-8258b138cb80.png)
+|3|Manjunath Balekundri|Electronics and Communications|Chess, Cricket, Playing games(bgmi)|Kakati, Belagavi|![WhatsApp Image 2022-05-16 at 3 15 06 PM](https://user-images.githubusercontent.com/105409930/168572011-12666c2a-0f45-4b77-aa3f-6c48d3ef76a6.jpeg)
 
-## 1.1 Questions and answer
-      Table 1: Questions and answers
-|SI. No.| Questions| Answer |Objective/Function/Constraint|
-|------|---------|------|-----------------------------|
-|1.|We need a machine that will sort the gems based on colour?| Yes, we can create a machine which can sort the gems based on colour | Objective|
-|2.|Do you want the sorted gems to packed in the wrapper ?|No, we want machine only for sorting purpose |Function|
-|3.|Do you need automatic machine or semiautomatic machine ?|We are in need of semiautomatic machine |Objective|
-|4.|Do you need the count of gems sorted to be displayed on digital display ?|Yes, we want the count of gems  sorted to be displayed| Function|
-|5.|Do you need any type of indicator when the sorting machine becomes full?|Yes, we need a indicator that could indicate the sorting machine is full| Function|
-|6.|What should be the size of the machine?|1x1x1|Constraint|
-|7.|What is your budget?|3500|Constraint|
-|8.|At what time do you want this machine?|Within 1 month |Constraint|
-|9.|What should be the weight of the machine?|3kg|Constraint|
-|10.|Whether you need portable or fixed machine?|Machine should be portable| Objective|
-|11.|Is the machine is user friendly?|Yes| Objective|
-|12.|Which type of indicator you want?|Buzzer| Function|
-|13.|You need led lighting system on it?|Yes| Function|
-|14.|Whether the gems should be sorted one at a time?|Yes| Constraint|
-|15.|whether it should work on battery or electricity?|Electricity| Function|
-## 1.2 Basic Survey and requirements
-      Table 2: Observation from a literature survey
-|SI.NO.| Observation from Surveys| Requirements|
-|-----|------------------------|------------|
-|1|Weight of Machine| It should be easy to carry and transportable|
-|2|Cost|Machine should be built with minimum budget|
-|3|Materials to be used| Materials used to build, must be of light weight|
-## 1.3 Identifying Client's Objectives
-### Step 1: Prepare a list of design objectives
-      Table 3: Objectives identified
-|SI.NO.| Objectives|
-|-----|----------|
-|1|Machine should be Semi-automatic|
-|2|Machine should be portable|
-|3|Machine should be User-friendly|
