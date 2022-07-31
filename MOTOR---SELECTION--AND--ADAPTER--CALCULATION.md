@@ -1,0 +1,86 @@
+###  Material used : 
+                    = 1.19 g/cm
+
+###  Volume of gems placing device = Volume of b1 semicircle cylinder - Volume of b2 semicircle cylinder - Volume of circle
+                                   =  1/2 * 3.14 * r^2 * h
+
+                                   = 1/2 * 3.14 * 36 * 0.2 - 1/2 * 3.14 * (6.25/2)^2 * 0.2
+                                   = 11.304  -  3.0664  - 0.01413
+
+###  Mass of  gems placing device: 
+                                   = 8.16695 * 1.188
+                                   = 9.76 g
+
+### Total mass : 
+               = 9.769/7.9
+               = 17.667 g 
+
+### Force :
+              = m = 17.602 g 
+              = 0.017669 kg 
+
+### Torque: 
+           = 0.01769 * 6
+           = 0.10601689444
+
+### FOS:
+        = 1.5 
+        = 0.10601689444 * 1.5 
+        = 0.1590 kg cm 
+
+### Slider Calculation :
+                       Material used = Arcylic material = Density of arcylic material = 1.19 g/ cm 
+Volume of slider = 12.6 cm^3 
+Mass of the slider = Volume of Slider  * Density of arcylic material 
+                   = 12.6 * 1.188 
+                   = 14.9688
+
+
+### Total mass:
+               = Mass of slider + Mass of 1 gem 
+               = 14.9688 + 0.79 
+               = 15.7588 * 10^-3 kg 
+               = 0.0157588 kg 
+
+
+### Force :   
+           m= 0.0157588 * 14
+            
+### Torque : 
+            = Force of slider * perpendicular distance 
+            = 0.0157588 * 14 
+            = 0.2206232
+
+### FOS : 
+         = 1.5 
+         = 60.220623 * 1.5 
+         = 0.3309348 
+
+
+### Adapter Selection : 
+                      | Voltage |  Running Current  |    Stall current 
+
+  Servomotor        : | 5V      |      350 mA       |   1500 mA   
+         
+  Servomotor 5G 90  : |  5V     |     250 mA        |    360  mA
+
+
+  Ardiuno           : | 5V      |       100 mA      |
+       
+     
+  Color sensor      : |  5V     |     100 mA        |
+     
+
+Voltage required of adaptor = 5V
+
+
+Current required  = 2060 mA
+ 
+                  = FOS = 1.5
+ 
+                  = 2060 * 1.5 
+
+                  = 3060 
+
+
+                     
