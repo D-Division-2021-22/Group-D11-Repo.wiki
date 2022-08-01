@@ -1,5 +1,5 @@
-###  Material used : 
-                    = 1.19 g/cm
+###  Material used : Acrylic material
+       Density of acrylic material= 1.19 g/cm
 ### Gem Placing Device :
 ![Screenshot (8)](https://user-images.githubusercontent.com/105409923/182095150-5be59396-3c35-48ee-843f-26994ab1bef4.png)
 
@@ -12,24 +12,24 @@
 
 ###  Mass of  gems placing device: 
                                    = 8.16695 * 1.188
-                                   = 9.76 g
+                                   = 9.703g
 
 ### Total mass : 
-               = 9.769/7.9
-               = 17.667 g 
+               = 9.703+7.9
+               = 17.603 g 
 
 ### Force :
-              = m = 17.602 g 
-              = 0.017669 kg 
+           Force= m = 17.603 g 
+              = 0.017603 kg 
 
 ### Torque: 
-           = 0.01769 * 6
-           = 0.10601689444
+           = 0.017603 * 6
+           = 0.10501689444
 
 ### FOS:
         = 1.5 
-        = 0.10601689444 * 1.5 
-        = 0.1590 kg cm 
+        = 0.105622 * 1.5 
+        = 0.1584 kg cm 
 ### Slider :
 ![Screenshot (9)](https://user-images.githubusercontent.com/105409923/182095817-43f28b6b-5354-4bcf-af41-47aac12c6c2b.png)
 
@@ -49,8 +49,8 @@ Mass of the slider = Volume of Slider  * Density of arcylic material
 
 
 ### Force :   
-           m= 0.0157588 * 14
-            
+           Force=m= 0.0157588 
+                       
 ### Torque : 
             = Force of slider * perpendicular distance 
             = 0.0157588 * 14 
@@ -58,7 +58,7 @@ Mass of the slider = Volume of Slider  * Density of arcylic material
 
 ### FOS : 
          = 1.5 
-         = 60.220623 * 1.5 
+         = 0.220623 * 1.5 
          = 0.3309348 
 
 
@@ -85,7 +85,7 @@ Current required  = 2060 mA
  
                   = 2060 * 1.5 
 
-                  = 3060 
+                  = 3060 mA 
 
 
                      
