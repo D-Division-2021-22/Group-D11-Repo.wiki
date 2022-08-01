@@ -1,5 +1,8 @@
 ###  Material used : 
                     = 1.19 g/cm
+### Gem Placing Device :
+![Screenshot (8)](https://user-images.githubusercontent.com/105409923/182095150-5be59396-3c35-48ee-843f-26994ab1bef4.png)
+
 
 ###  Volume of gems placing device = Volume of b1 semicircle cylinder - Volume of b2 semicircle cylinder - Volume of circle
                                    =  1/2 * 3.14 * r^2 * h
@@ -27,6 +30,8 @@
         = 1.5 
         = 0.10601689444 * 1.5 
         = 0.1590 kg cm 
+### Slider :
+![Screenshot (9)](https://user-images.githubusercontent.com/105409923/182095817-43f28b6b-5354-4bcf-af41-47aac12c6c2b.png)
 
 ### Slider Calculation :
                        Material used = Arcylic material = Density of arcylic material = 1.19 g/ cm 
