@@ -3,8 +3,6 @@
 ### Gem Placing Device :
 ![Screenshot (8)](https://user-images.githubusercontent.com/105409923/182747646-8eefb331-733a-4c8d-ad3f-7dd4d8b5ce0f.png)
 
-
-
  Volume of gems placing device = Volume of b1 semicircle cylinder - Volume of b2 semicircle cylinder - Volume of circle
                                
                         Volume =  1/2 * 3.14 * r^2 * h
@@ -41,39 +39,39 @@ Mass of the slider = Volume of Slider  * Density of arcylic material
                 Mass = 14.9688
 
 
-### Total mass:
+Total mass:
                = Mass of slider + Mass of 1 gem 
          Total mass = 14.9688 + 0.79 
          Total mass = 15.7588 * 10^-3 kg 
          Total mass = 0.0157588 kg 
 
 
-### Force :   
+ Force :   
            Force=m= 0.0157588 kg
                        
-### Torque : 
+Torque : 
             = Force of slider * perpendicular distance 
       Torque = 0.0157588 * 14 
       Torque = 0.2206232 kg cm
 
-### FOS : 
+ FOS : 
          = 1.5 
          = 0.220623 * 1.5 
          = 0.3309348 kg cm
 
 
 ### Adapter Selection : 
-                      | Voltage |  Running Current  |    Stall current 
-
-  Servomotor        : | 5V      |      350 mA       |   1500 mA   
+   |Equipments | Voltage |  Running Current  | Stall current| 
+   |-----------|---------|-------------------|--------------|
+ | Servomotor        : | 5V      |      350 mA       |   1500 mA   |
          
-  Servomotor 5G 90  : |  5V     |     250 mA        |    360  mA
+ | Servomotor 5G 90  : |  5V     |     250 mA        |    360  mA|
 
 
-  Ardiuno           : | 5V      |       100 mA      |
+ | Ardiuno           : | 5V      |       100 mA      | |
        
      
-  Color sensor      : |  5V     |     100 mA        |
+| Color sensor      : |  5V     |     100 mA        | |
      
 
 Voltage required of adaptor = 5V
