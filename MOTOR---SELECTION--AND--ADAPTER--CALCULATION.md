@@ -61,8 +61,9 @@ Torque :
 
 
 ### Adapter Selection : 
-   |Equipments | Voltage |  Running Current  | Stall current| 
    |-----------|---------|-------------------|--------------|
+   |Equipments | Voltage |  Running Current  | Stall current| 
+   
    | Servomotor: | 5V|      350 mA       |   1500 mA   |
          
    | Servomotor 5G 90  : |  5V     |     250 mA        |    360  mA|
