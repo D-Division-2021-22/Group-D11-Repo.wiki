@@ -72,7 +72,7 @@ Torque :
        
      
 | Color sensor      : |  5V     |     100 mA        | |
-     
+|LCD Display|5V|120V|160V|     
 
 Voltage required of adaptor = 5V
 
