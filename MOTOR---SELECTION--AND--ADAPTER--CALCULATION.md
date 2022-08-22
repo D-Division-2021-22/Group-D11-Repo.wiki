@@ -63,16 +63,16 @@ Torque :
 ### Adapter Selection : 
    |Equipments | Voltage |  Running Current  | Stall current| 
    |-----------|---------|-------------------|--------------|
- | Servomotor        : | 5V      |      350 mA       |   1500 mA   |
+   | Servomotor: | 5V|      350 mA       |   1500 mA   |
          
- | Servomotor 5G 90  : |  5V     |     250 mA        |    360  mA|
+   | Servomotor 5G 90  : |  5V     |     250 mA        |    360  mA|
 
 
- | Ardiuno           : | 5V      |       100 mA      | |
+   | Ardiuno           : | 5V      |       100 mA      | |
        
      
-| Color sensor      : |  5V     |     100 mA        | |
-|LCD Display|5V|120V|160V|     
+   | Color sensor      : |  5V     |     100 mA        | |
+   |LCD Display|5V|120V|160V|     
 
 Voltage required of adaptor = 5V
 
