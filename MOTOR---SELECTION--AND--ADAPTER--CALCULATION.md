@@ -26,10 +26,10 @@ Total mass : Mass of placing device + mass of 10 gems
 
  Torque:  Force * displacement
            = 0.017603 * 6
-           = 0.10501689444 kg cm
+           = 0.105618kg cm
 
 FOS:  1.5 
-        = 0.105622 * 1.5 
+        = 0.105618 * 1.5 
         = 0.1584 kg cm 
 ### Slider :
 ![Screenshot (9)](https://user-images.githubusercontent.com/105409923/182747747-ec25e3ae-6bcf-4598-b655-e68911629a32.png)
