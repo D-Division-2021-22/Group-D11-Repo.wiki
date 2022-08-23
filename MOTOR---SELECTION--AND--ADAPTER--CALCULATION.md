@@ -38,13 +38,16 @@ FOS:  1.5
 ### Slider Calculation :
                        Material used = Arcylic material = Density of arcylic material = 1.19 g/ cm 
 Volume of slider = 12.6 cm^3 
-Mass of the slider = Volume of Slider  * Density of arcylic material 
+
+Mass of the slider = Volume of Slider*Density of arcylic material 
+
                 Mass  = 12.6 * 1.188 
                 Mass = 14.9688
 
 
 Total mass:
-               = Mass of slider + Mass of 1 gem 
+        = Mass of slider + Mass of 1 gem 
+
          Total mass = 14.9688 + 0.79 
          Total mass = 15.7588 * 10^-3 kg 
          Total mass = 0.0157588 kg 
@@ -55,6 +58,7 @@ Total mass:
                        
 Torque : 
             = Force of slider * perpendicular distance 
+
       Torque = 0.0157588 * 14 
       Torque = 0.2206232 kg cm
 
