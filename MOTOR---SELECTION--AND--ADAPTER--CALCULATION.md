@@ -11,11 +11,15 @@
                         Volume = 11.304  -  3.0664  - 0.01413
 
   Mass of  gems placing device: 
-                         Mass = 8.16695 * 1.188
-                         Mass = 9.703g
+
+       Mass = 8.16695 * 1.188
+              Mass = 9.703g
+
 Total mass : Mass of placing device + mass of 10 gems
+
        Total mass     = 9.703+7.9
        Total mass     = 17.603 g 
+
  Force :
            Force = m = 17.603 g 
            Force = 0.017603 kg 
